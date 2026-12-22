@@ -1,0 +1,10 @@
+[server]
+showEmailPrompt = false
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#A8235F"
+base = "light"
